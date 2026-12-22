@@ -293,11 +293,6 @@ export const releases = [
     "2025-12-30",
     "/covers/15.png",
     {
-      soundcloud: [
-        {
-          url: "https://soundcloud.com/kamytt/saint",
-        },
-      ],
       bandlink: "https://band.link/02z6P",
       youtube: [
         {
@@ -318,11 +313,6 @@ export const releases = [
     "2026-01-09",
     "/covers/16.png",
     {
-      soundcloud: [
-        {
-          url: "https://soundcloud.com/kamytt/weakened",
-        },
-      ],
       bandlink: "https://band.link/jzkS0",
       youtube: [
         {
