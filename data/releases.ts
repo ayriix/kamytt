@@ -621,7 +621,7 @@ export const releases = [
   createRelease(
     "hubris",
     "HUBRIS",
-    "2026-01-01",
+    "2027-01-01",
     "/covers/27.jpg",
     {
       soundcloud: [
