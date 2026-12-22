@@ -610,6 +610,38 @@ export const releases = [
       bandlink: "https://band.link/oQaRW",
       youtube: [
         {
+          url: "https://www.youtube.com/watch?v=TmnGquXoyDg",
+        },
+        {
+          url: "https://www.youtube.com/watch?v=917RN1zbklg",
+          label: "SLOWED",
+        },
+        {
+          url: "https://www.youtube.com/watch?v=PkTN75_N5_A",
+          label: "ULTRASLOWED",
+        },
+      ],
+    },
+    {
+      file: "/audios/pskovtekk.wav",
+      start: 11,
+      duration: 30,
+    },
+  ),
+  createRelease(
+    "hubris",
+    "HUBRIS",
+    "2026-01-01",
+    "/covers/27.jpg",
+    {
+      soundcloud: [
+        {
+          url: "https://soundcloud.com/kamytt/sets/hubris",
+        },
+      ],
+      bandlink: "https://band.link/hubris",
+      youtube: [
+        {
           url: "https://kamytt.vercel.app/404",
         },
         {
@@ -623,8 +655,8 @@ export const releases = [
       ],
     },
     {
-      file: "/audios/pskovtekk.wav",
-      start: 11,
+      file: "/audios/hubris.wav",
+      start: 48.3,
       duration: 30,
     },
   ),
